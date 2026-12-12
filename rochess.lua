@@ -8,7 +8,8 @@ local function dapatkanLangkahTerbaik(fenString)
     end
 
     local response = reqFunc({
-        Url = "https://chess-api.com",
+        Url = "https://chess-api.com" .. "/v1",
+            
         Method = "POST",
         Headers = {
             ["Content-Type"] = "application/json"
